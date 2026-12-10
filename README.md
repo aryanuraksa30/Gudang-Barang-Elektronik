@@ -19,12 +19,12 @@ Semua ada dalam satu file, `js/struktur-data.js`, dibagi per materi dengan pemba
 
 | Materi | Bagian di `struktur-data.js` | Dipakai untuk |
 |---|---|---|
-| Minggu 1: record | bagian `record` | `Barang` (kode, nama, kategori, stok, harga) |
-| Minggu 2: array | bagian `array` | `DaftarBarang`: array berukuran tetap (50 slot), sisip dan hapus dengan menggeser elemen |
-| Minggu 3: searching | bagian `searching` | `sequentialSearch` dan `binarySearch` (array selalu urut menurut kode) |
-| Minggu 4 dan 5: sorting | bagian `sorting` | `bubbleSort`, `selectionSort`, `insertionSort` |
-| Minggu 6: stack | bagian `stack` | `Stack` (kapasitas 20) untuk riwayat dan Undo |
-| Minggu 7: queue | bagian `queue` | `Queue` melingkar (kapasitas 10) untuk antrean pesanan |
+| record | bagian `record` | `Barang` (kode, nama, kategori, stok, harga) |
+| array | bagian `array` | `DaftarBarang`: array berukuran tetap (50 slot), sisip dan hapus dengan menggeser elemen |
+| searching | bagian `searching` | `sequentialSearch` dan `binarySearch` (array selalu urut menurut kode) |
+| sorting | bagian `sorting` | `bubbleSort`, `selectionSort`, `insertionSort` |
+| stack | bagian `stack` | `Stack` (kapasitas 20) untuk riwayat dan Undo |
+| queue | bagian `queue` | `Queue` melingkar (kapasitas 10) untuk antrean pesanan |
 
 ## Cara membuka
 
